@@ -1,0 +1,2 @@
+boto3
+selenium==4.33.0
